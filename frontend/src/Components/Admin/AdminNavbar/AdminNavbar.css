@@ -1,0 +1,12 @@
+.studnavbar{
+  background-color:rgb(85, 190, 223);
+  padding: 30px;
+}
+.adminnav-item{
+  color: black;
+  margin-left: 35px;
+}
+.list-items{
+  text-decoration: none;
+color: black;
+}

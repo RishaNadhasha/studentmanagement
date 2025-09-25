@@ -1,0 +1,55 @@
+.student-login-container {
+    background-color: #9eabac; /* Background color */
+    min-height: 100vh; /* Full viewport height */
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center horizontally */
+    justify-content: center; /* Center vertically */
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center; /* Ensure text centering */
+}
+
+.student-login-container p {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+table {
+    margin: 0 auto; /* Center the table */
+    border-collapse: separate;
+    border-spacing: 10px;
+}
+
+td {
+    padding: 10px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 250px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    box-sizing: border-box;
+}
+
+.buttons {
+    text-align: center;
+}
+
+button.login {
+    padding: 10px 20px;
+    border: none;
+    background-color: rgb(120, 130, 133);
+    color: rgb(15, 14, 14);
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+button.login:hover {
+    background-color: rgb(50, 150, 180);
+}

@@ -1,0 +1,18 @@
+.name-reg{
+    margin-left: 450px;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.marks-table {
+    border-collapse: collapse;
+    margin: auto;
+    background-color: rgb(204, 171, 171);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.marks-table td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}

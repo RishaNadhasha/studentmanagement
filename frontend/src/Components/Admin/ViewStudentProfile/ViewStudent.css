@@ -1,0 +1,17 @@
+.table{
+    margin-top: 30px;
+    margin-left: 300px;
+
+}
+
+.submit{
+    font-weight: bold;
+    background-color: rgb(146, 203, 146);
+    color: rgb(4, 4, 4);
+}
+.Clear{
+     font-weight: bold;
+    background-color: rgb(241, 102, 102);
+    color:rgb(12, 12, 12);
+    margin-left: 10px;
+}

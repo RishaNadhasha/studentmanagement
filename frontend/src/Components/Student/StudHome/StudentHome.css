@@ -1,0 +1,15 @@
+.hi {
+    text-indent: 2.5cm;
+    word-spacing: 0.2cm;
+    text-align: justify;
+    padding-left: 20px;
+    padding-top: 50px;
+}
+
+.image {
+    width: 500px;
+    height: 320px;
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-top: 60px;
+}

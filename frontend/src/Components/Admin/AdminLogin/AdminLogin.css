@@ -1,0 +1,15 @@
+.details{
+    margin-top: 30px;
+    margin-left: 500px;
+
+}
+.log{
+    background-color: rgb(85, 146, 85);
+    color: rgb(4, 4, 4);
+    text-decoration: none;
+} 
+.Clear{
+    background-color: red;
+    color:rgb(12, 12, 12);
+    margin-left: 10px;
+}

@@ -1,0 +1,39 @@
+.table2{
+     margin-top:50px;
+    margin-left:250px;
+    height:600px;
+    width:70%;
+     
+  text-align: center;   
+
+}
+.details{
+    margin-top: 30px;
+    margin-left: 500px;
+
+}
+
+.Submit{
+    font-weight: bold;
+    background-color: rgb(52, 134, 52);
+    color: rgb(4, 4, 4);
+}
+.Clear{
+     font-weight: bold;
+    background-color: rgb(177, 55, 55);
+    color:rgb(12, 12, 12);
+    margin-left: 10px;
+}
+.table4 {
+    border-collapse: collapse;
+    margin: auto;
+    background-color: rgb(204, 171, 171);
+    padding: 20px;
+    width: 20%;
+    border-radius: 10px;
+}
+
+.table4 td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}

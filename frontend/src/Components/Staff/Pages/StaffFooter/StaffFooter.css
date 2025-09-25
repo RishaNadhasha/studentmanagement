@@ -1,0 +1,13 @@
+.footer{
+    background-color: rgb(155, 211, 235);
+    padding: 60px 60px;
+    display: flex;
+    list-style: none;
+    color:rgb(59, 72, 147);
+     justify-content: space-around;
+     text-decoration: none ;
+}
+
+.click{
+    color: rgb(49, 30, 59);
+}

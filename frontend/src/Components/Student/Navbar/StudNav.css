@@ -1,0 +1,15 @@
+.studnavbar{
+  background-color:rgb(85, 190, 223);
+  padding: 30px;
+}
+.studnav-item{
+  color: black;
+  margin-left: 100px;
+}
+.list-items{
+  text-decoration: none;
+color: black;
+}
+.studlogout{
+  background-color: rgb(136, 136, 177);
+}

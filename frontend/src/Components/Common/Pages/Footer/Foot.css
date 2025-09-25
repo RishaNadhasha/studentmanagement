@@ -1,0 +1,27 @@
+.homefoot {
+  background-color: rgb(216, 223, 226);
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+  color: rgb(59, 72, 147);
+}
+
+.homefooter-section {
+  display: flex;
+  flex-direction: column;
+  margin: 0 10px;
+}
+
+.links {
+  text-decoration: none;
+  color: rgb(59, 72, 147);
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.link-lists {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: rgb(22, 62, 97);
+}

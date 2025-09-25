@@ -1,0 +1,63 @@
+.student-register-container {
+    background-color: #bcd8ec;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.table1 {
+    border-collapse: collapse;
+    margin: auto;
+    background-color: rgb(204, 171, 171);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.table1 td {
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+.studentreglink {
+    font-weight: bold;
+    background-color: rgb(33, 160, 202);
+    color: rgb(4, 4, 4);
+    padding: 5px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.studentregbutton {
+    font-weight: bold;
+    background-color: rgb(4, 176, 73);
+    color: rgb(12, 12, 12);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+.studentclearbutton {
+    font-weight: bold;
+    background-color: rgb(221, 37, 37);
+    margin-left: 6px;
+    color: rgb(12, 12, 12);
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+.studentregbutton:hover {
+    background-color: rgb(3, 130, 54);
+}
+
+input[type="text"],
+input[type="password"] ,
+input[type="email"],
+input[type="number"]{
+    width: 250px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+}
